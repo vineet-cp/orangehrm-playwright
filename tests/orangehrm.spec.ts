@@ -16,7 +16,6 @@ test('login to OrangeHRM', async ({page})=>{
 
     await page.getByRole('button', {name : 'Login'}).click();
 
-    await expect(page.getByText('Dashboard').first()).toBeVisible();
-
-
+    //await expect(page.locator('.oxd-text oxd-text--h6 oxd-topbar-header-breadcrumb-module')).toHaveText('Dashboard');
+    await expect(page.getByRole('heading', {name : 'Dashboard'})).toBeVisible();
 });
